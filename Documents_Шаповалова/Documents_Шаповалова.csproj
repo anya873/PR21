@@ -70,6 +70,7 @@
     </Compile>
     <Compile Include="Classes\Common\DBConnection.cs" />
     <Compile Include="Classes\DocumentContext.cs" />
+    <Compile Include="Classes\Responsible.cs" />
     <Compile Include="Elements\Item.xaml.cs">
       <DependentUpon>Item.xaml</DependentUpon>
     </Compile>
