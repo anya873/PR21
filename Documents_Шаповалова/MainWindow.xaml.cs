@@ -1,7 +1,5 @@
-﻿using System;
-using System.Collections.Generic;
+﻿using System.Collections.Generic;
 using System.Windows;
-using System.Windows.Controls;
 using Documents_Шаповалова.Classes;
 
 namespace Documents_Шаповалова
@@ -10,14 +8,17 @@ namespace Documents_Шаповалова
     {
         public static MainWindow init;
 
-        // Свойство/поле типа List<DocumentContext>,
-        // инициализируется результатом метода AllDocuments() у DocumentContext
-        public List<DocumentContext> AllDocuments = new DocumentContext().AllDocuments();
+        public List<DocumentContext> AllDocuments =
+            new DocumentContext().AllDocuments();
+
+        public List<ResponsibleContext> AllResponsibles =
+            new ResponsibleContext().AllResponsibles();
 
         public enum pages
         {
             main,
-            add
+            add,
+            responsibles
         }
 
         public MainWindow()
@@ -33,6 +34,8 @@ namespace Documents_Шаповалова
                 frame.Navigate(new Pages.Main());
             else if (_pages == pages.add)
                 frame.Navigate(new Pages.Add());
+            else if (_pages == pages.responsibles)
+                frame.Navigate(new Pages.Responsibles());
         }
     }
 }

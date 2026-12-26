@@ -18,6 +18,13 @@ namespace Documents_Шаповалова.Pages
             foreach (DocumentContext document in MainWindow.init.AllDocuments)
                 parent.Children.Add(new Elements.Item(document));
         }
+        private void OpenResponsibles(object sender, RoutedEventArgs e)
+        {
+            MainWindow.init.AllResponsibles =
+                new ResponsibleContext().AllResponsibles();
+            MainWindow.init.OpenPages(MainWindow.pages.responsibles);
+        }
+
 
         private void Exit(object sender, RoutedEventArgs e)
         {

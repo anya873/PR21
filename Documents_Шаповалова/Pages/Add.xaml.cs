@@ -10,6 +10,9 @@ using System.Windows.Media.Imaging;
 
 namespace Documents_Шаповалова.Pages
 {
+    /// <summary>
+    /// Логика взаимодействия для Add.xaml
+    /// </summary>
     public partial class Add : Page
     {
         public Document Document;
@@ -35,7 +38,7 @@ namespace Documents_Шаповалова.Pages
             }
 
             tb_name.Text = document.name;
-            cb_user.SelectedValue = document.user_id;     // выбираем по коду
+            cb_user.SelectedValue = document.user_id;
             tb_id.Text = document.id_document.ToString();
             tb_date.Text = document.date.ToString("dd.MM.yyyy");
             tb_status.SelectedIndex = document.status;
@@ -43,10 +46,12 @@ namespace Documents_Шаповалова.Pages
             btnAdd.Content = "Изменить";
         }
 
-        // Загружаем список ответственных в ComboBox
+        // Загрузка списка ответственных в ComboBox
         private void LoadResponsibles()
         {
-            List<Responsible> responsibles = new Responsible().AllResponsibles();
+            List<ResponsibleContext> responsibles =
+                new ResponsibleContext().AllResponsibles();
+
             cb_user.ItemsSource = responsibles;
             cb_user.DisplayMemberPath = "fio";
             cb_user.SelectedValuePath = "id";

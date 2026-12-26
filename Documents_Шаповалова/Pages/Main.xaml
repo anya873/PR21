@@ -31,5 +31,8 @@
             </StackPanel>
         </ScrollViewer>
         <Button Click="AddDocuments" Content="Добавить" Margin="10,13,496,12" Grid.Row="2" Grid.ColumnSpan="2" Background="White"/>
+        <Button Click="OpenResponsibles" Content="Ответственные"
+        Margin="300,13,200,12" Grid.Row="2" Grid.ColumnSpan="2"
+        Background="White"/>
     </Grid>
 </Page>

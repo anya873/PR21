@@ -38,8 +38,8 @@
 
         <!-- БЫЛО: TextBox tb_user -->
         <ComboBox x:Name="cb_user" HorizontalAlignment="Left" Margin="254,184,0,0"
-                  VerticalAlignment="Top" Width="526" Height="29"
-                  DisplayMemberPath="fio" SelectedValuePath="id"/>
+          VerticalAlignment="Top" Width="526" Height="29"
+          DisplayMemberPath="fio" SelectedValuePath="id"/>
 
         <Label Content="Укажите код документа:" HorizontalAlignment="Left"
                Margin="245,218,0,0" VerticalAlignment="Top" Width="323"/>

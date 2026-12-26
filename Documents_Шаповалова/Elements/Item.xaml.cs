@@ -1,10 +1,10 @@
 ﻿using System;
-using System.Collections.Generic;
 using System.Linq;
 using System.Windows;
 using System.Windows.Controls;
 using System.Windows.Media.Imaging;
 using Documents_Шаповалова.Classes;
+using Documents_Шаповалова.Model; // ДОБАВЛЕНО для типа Responsible
 
 namespace Documents_Шаповалова.Elements
 {
@@ -25,8 +25,8 @@ namespace Documents_Шаповалова.Elements
             if (!string.IsNullOrEmpty(Document.src))
                 img.Source = new BitmapImage(new Uri(Document.src));
 
-            // Получаем ФИО по коду
-            Responsible resp = new Responsible()
+            // ИСПРАВЛЕНО: создаём ResponsibleContext, а не Responsible
+            Responsible resp = new ResponsibleContext()
                 .AllResponsibles()
                 .FirstOrDefault(r => r.id == Document.user_id);
 
